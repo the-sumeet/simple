@@ -1,22 +1,11 @@
-body {
-  color: #222;
-  font-family: sans-serif;
-  line-height: 1.5;
-  margin: 1rem;
-  max-width: 768px;
-}
+@import "tailwindcss";
 
-header {
-  border-bottom: 1px solid #222;
-  margin-bottom: 1rem;
-}
+@import "tailwindcss";
 
-footer {
-  border-top: 1px solid #222;
-  margin-top: 1rem;
-}
+/* Scan the theme's layouts and any content files */
+@source "../../../layouts/**/*.html";
+@source "../../../content/**/*.md";
 
-a {
-  color: #00e;
-  text-decoration: none;
-}
+/* CRITICAL: Also scan the main project layouts in case the user overrides your theme templates */
+@source "../../../../layouts/**/*.html";
+@source "../../../../content/**/*.md";

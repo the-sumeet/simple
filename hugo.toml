@@ -22,3 +22,12 @@ title = 'My New Hugo Site'
   [module.hugoVersion]
     extended = false
     min = '0.146.0'
+
+
+[[build.cachebusters]]
+  source = '(postcss|tailwind)\.config\.js'
+  target = 'css'
+
+[[build.cachebusters]]
+  source = 'assets/.*\.(css|js)'
+  target = 'css'
