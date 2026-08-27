@@ -23,6 +23,11 @@ title = 'My New Hugo Site'
     extended = false
     min = '0.146.0'
 
+[markup]
+  [markup.goldmark]
+    [markup.goldmark.renderer]
+      unsafe = true
+
 
 [[build.cachebusters]]
   source = '(postcss|tailwind)\.config\.js'
