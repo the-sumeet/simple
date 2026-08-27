@@ -7,7 +7,14 @@
 {{ $styles := resources.Get "css/main.css" | css.TailwindCSS }}
 
 {{ if hugo.IsProduction }}
-  {{ $styles = $styles | minify | fingerprint }}
+{{ $styles = $styles | minify | fingerprint }}
 {{ end }}
 
-<link rel="stylesheet" href="{{ $styles.RelPermalink }}" {{ if hugo.IsProduction }}integrity="{{ $styles.Data.Integrity }}"{{ end }}>
+{{ with .Params.redirectUrl }}
+<meta http-equiv="refresh" content="0; url={{ . }}">
+<link rel="canonical" href="{{ . }}">
+<script>window.location.replace({{ . }});</script>
+{{ end }}
+
+<link rel="stylesheet" href="{{ $styles.RelPermalink }}" {{ if hugo.IsProduction
+  }}integrity="{{ $styles.Data.Integrity }}" {{ end }}>
