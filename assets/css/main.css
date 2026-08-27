@@ -23,4 +23,12 @@
      a {
        @apply underline text-primary
      }
+
+     blockquote {
+      @apply border-primary;
+     }
+
+     ul {
+      @apply marker:text-primary
+     }
    }

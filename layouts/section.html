@@ -1,12 +1,12 @@
 {{ define "main" }}
 <div>
-  <h1 class="font-bold text-4xl">{{ .Title }}</h1>
+  <h1 class="">{{ .Title }}</h1>
   <hr>
 </div>
 {{ .Content }}
 {{ range .Pages }}
 <section>
-  <h2 class="font-bold"><a href="{{ .RelPermalink }}">{{ .LinkTitle }}</a></h2>
+  <h2 class=""><a href="{{ .RelPermalink }}">{{ .LinkTitle }}</a></h2>
   {{ .Summary }}
 </section>
 {{ end }}
