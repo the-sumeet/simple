@@ -1,16 +1,13 @@
 {{ define "main" }}
-<div>
-  <h1 class="">{{ .Title }}</h1>
-  <hr>
-</div>
+<h1 class="">{{ .Title }}</h1>
 {{ .Content }}
-  <ul class="list-none pl-0">
+<ul class="list-none pl-0">
 
-{{ range .Pages }}
-    <li>
-      <p class=""><a href="{{ .RelPermalink }}">{{ .LinkTitle }}</a></p>
-    </li>
-{{ end }}
-  </ul>
+  {{ range .Pages }}
+  <li>
+    <p class=""><a href="{{ .RelPermalink }}">{{ .LinkTitle }}</a></p>
+  </li>
+  {{ end }}
+</ul>
 
 {{ end }}
