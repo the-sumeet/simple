@@ -1,11 +1,21 @@
-@import "tailwindcss";
+   @import "tailwindcss";
 
-@import "tailwindcss";
+   @source "../../layouts/**/*.html";
+   @source "../../content/**/*.md";
 
-/* Scan the theme's layouts and any content files */
-@source "../../../layouts/**/*.html";
-@source "../../../content/**/*.md";
 
-/* CRITICAL: Also scan the main project layouts in case the user overrides your theme templates */
-@source "../../../../layouts/**/*.html";
-@source "../../../../content/**/*.md";
+   @theme {
+     --color-text: #2e2910;
+     --color-primary: #2c5745;
+     --color-accent: #eb7d00;
+     --color-background: #ebe3a7;
+     --font-serif: ui-serif, Georgia, Cambria, "Times New Roman", Times, serif;
+   }
+
+   @layer base {
+     body {
+       background-color: var(--color-background);
+       color: var(--color-text);
+       font-family: var(--font-serif);
+     }
+   }
