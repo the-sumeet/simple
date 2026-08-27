@@ -1,14 +1,14 @@
    @import "tailwindcss";
-
+   @plugin "@tailwindcss/typography";
    @source "../../layouts/**/*.html";
    @source "../../content/**/*.md";
 
 
    @theme {
-     --color-text: #2e2910;
-     --color-primary: #2c5745;
-     --color-accent: #eb7d00;
-     --color-background: #ebe3a7;
+     --color-text: #0A2947;
+     --color-primary: #8B5E3C;
+     --color-accent: #D3D4C0;
+     --color-background: #F3E4C9;
      --font-serif: ui-serif, Georgia, Cambria, "Times New Roman", Times, serif;
    }
 
@@ -17,5 +17,10 @@
        background-color: var(--color-background);
        color: var(--color-text);
        font-family: var(--font-serif);
+       @apply text-xl prose;
+     }
+
+     a {
+       @apply underline text-primary
      }
    }
