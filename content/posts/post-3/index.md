@@ -1,7 +1,7 @@
 +++
 title = 'Post 3: Markdown Feature Showcase'
 date = 2023-03-15T11:00:00-07:00
-draft = false
+draft = true
 tags = ['markdown', 'showcase', 'typography', 'red', 'green', 'blue']
 +++
 
