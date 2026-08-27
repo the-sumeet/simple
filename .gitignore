@@ -1,1 +1,16 @@
-node_modules
+# Hugo build output
+public/
+resources/_gen/
+resources/
+.hugo_build.lock
+
+# Node / Tailwind dependencies
+node_modules/
+package-lock.json.log
+npm-debug.log*
+
+# OS and Editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
