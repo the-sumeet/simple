@@ -4,10 +4,13 @@
   <hr>
 </div>
 {{ .Content }}
+  <ul class="list-none pl-0">
+
 {{ range .Pages }}
-<section>
-  <h2 class=""><a href="{{ .RelPermalink }}">{{ .LinkTitle }}</a></h2>
-  {{ .Summary }}
-</section>
+    <li>
+      <p class=""><a href="{{ .RelPermalink }}">{{ .LinkTitle }}</a></p>
+    </li>
 {{ end }}
+  </ul>
+
 {{ end }}
